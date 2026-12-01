@@ -4,7 +4,7 @@ A MERN personal finance tracker with monthly budgets, analytics charts and CSV e
 
 ![CI](https://github.com/kknsrn/spendwise/actions/workflows/ci.yml/badge.svg)
 
-**🔗 Live demo:** _coming soon_  
+**🔗 Live demo:** https://spendwise-q0ma.onrender.com  
 **📦 Repo:** https://github.com/kknsrn/spendwise
 
 > Hosted on a free tier — the first request after a while can take ~30–50 s while the server wakes up.
